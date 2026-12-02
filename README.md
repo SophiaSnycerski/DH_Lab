@@ -1,4 +1,4 @@
-# DH_Lab Studying climate change discourse with digital methods
+# Studying climate change discourse with digital methods
 
 DH Lab project, University of Bern, HS 2026.
 
