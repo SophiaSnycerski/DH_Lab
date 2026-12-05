@@ -1,0 +1,5 @@
+title: "Who gets studied?"
+description: "Platforms, methods and data in research on online climate change discourse — DH Lab, UniBern, HS 2026"
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+  - jekyll-remote-theme
