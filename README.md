@@ -5,7 +5,7 @@ Which platforms, methods, data sources and regions do studies of online climate 
 ## The data
 The dataset is my own Zotero bibliography: **31 peer-reviewed studies** about climate change discourse online.
 
-- **Found via:** Google search + "Related articles" (~10 Oct 2026), Google Scholar (13 Nov 2026) and OpenAlex (13 Nov 2026), all with the same search query "Studying climate change discourse with digital methods".
+- **Found via:** Google search + "Related articles" (10 Oct 2026), Google Scholar (13 Nov 2026) and OpenAlex (13 Nov 2026), all with the same search query "Studying climate change discourse with digital methods".
 - **Tagged by hand** after reading each paper's methods section, with four categories and a fixed vocabulary (several values per paper are allowed):
   - `platform:` e.g. twitter, reddit, weibo, news, blogs
   - `method:`e.g. network-analysis, topic-modelling, sentiment, content-analysis
