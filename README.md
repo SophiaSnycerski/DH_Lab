@@ -27,6 +27,7 @@ The dataset is my own Zotero bibliography: **31 peer-reviewed studies** about cl
 | Data (Zotero CSV, 31 papers) | [data/](https://github.com/SophiaSnycerski/DH_Lab/tree/main/data) |
 | Analysis notebook | [notebooks_DH Project_DH_Lab_analysis.ipynb](https://github.com/SophiaSnycerski/DH_Lab/blob/main/notebook/notebooks_DH%20Project_DH_Lab_analysis.ipynb) |
 | Data model | [model/](https://github.com/SophiaSnycerski/DH_Lab/tree/main/model) |
+| Codebook (tagging rules) | [codebook/codebook.md](codebook/codebook.md) |
 
 ## Results
 
