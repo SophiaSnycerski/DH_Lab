@@ -21,18 +21,10 @@ The dataset is my own Zotero bibliography: **31 studies** about climate change d
 
 | Folder | Contents |
 |---|---|
-| `data/` | `DH_Zotero_V3.csv` – Zotero export with all tags |
-| `model/` | Data model diagram (draw.io) |
-| `notebook/` | Jupyter notebook with the analysis and charts it produces |
-
-## Files
-
-| What | Link |
-|---|---|
-| Data (Zotero CSV, 31 papers) | [data/](https://github.com/SophiaSnycerski/DH_Lab/tree/main/data) |
-| Analysis notebook | [notebooks_DH Project_DH_Lab_analysis.ipynb](https://github.com/SophiaSnycerski/DH_Lab/blob/main/notebook/notebooks_DH%20Project_DH_Lab_analysis.ipynb) |
-| Data model | [model/](https://github.com/SophiaSnycerski/DH_Lab/tree/main/model) |
-| Codebook (tagging rules) | [codebook/codebook.md](codebook/codebook.md) |
+| [data/](https://github.com/SophiaSnycerski/DH_Lab/tree/main/data) | `DH_Zotero_V3.csv`: Zotero export of the 31 papers with all tags |
+| [notebook/](https://github.com/SophiaSnycerski/DH_Lab/blob/main/notebook/notebooks_DH%20Project_DH_Lab_analysis.ipynb) | Jupyter notebook with the analysis and the charts it produces |
+| [model/](https://github.com/SophiaSnycerski/DH_Lab/tree/main/model) | Data model diagram (draw.io) |
+| [codebook/](codebook/codebook.md) | Codebook: all tags and tagging rules |
 
 ## Results
 
