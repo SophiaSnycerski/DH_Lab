@@ -62,7 +62,7 @@ The notebook (Python, pandas) splits the Zotero tags into a table, counts them p
 Small, hand-collected sample with English search words and one coder, so these are patterns in my sample, not in all research. More detail will follow in the write-up (coming after the presentation on 8 Dec 2026).
 
 ## AI use
-XXX - Fill out 
+The research decisions, reading and tagging are my own work. I used Claude (Anthropic) to write the notebook code, draft the codebook from my tagging decisions, and guide me through GitHub.
 
 ## Licence
 Data and content: [CC0 1.0 Universal](LICENSE) – free to use for any purpose, no credit required.
