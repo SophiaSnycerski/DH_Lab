@@ -1,5 +1,6 @@
 ---
 title: Studying climate change discourse with digital methods
+permalink: /
 ---
 ---
 ## Research question
