@@ -15,7 +15,7 @@ I used the same search words in three tools: "Studying climate change discourse 
 | Papers | Tool | Date | How |
 | --- | --- | --- | --- |
 | #1–19 | Google search | 10 Oct 2026 | Search, then followed "Related articles" under good results (snowballing) |
-| #20–25 | Google Scholar | 13 Nov 2026 | Search, screened results by title and abstract |
+| #20–25 | Google Scholar | 13 Nov 2026 | Search, screened results on page |
 | #26–32 | OpenAlex | 13 Nov 2026 | Search, sorted by "Best matches"; screened the first 10 only |
 
 **Inclusion rules.** A paper is selected if all three are true:
@@ -68,7 +68,7 @@ All tags are lowercase, with hyphens instead of spaces, and start with their cat
 | `method:classification` | Trains a model to sort texts into classes | Shiwakoti et al. 2024 |
 | `method:review` | Literature review | Ghiloufi et al. 2025 |
 
-These build on the six method categories in Ghiloufi et al. 2025 (sentiment, topic modelling, classification, clustering and combinations). I added network, content, discourse and review tags because my dataset also includes network and manual studies.
+My method tags start from the six categories in Ghiloufi et al. 2025 (sentiment, topic modelling, classification, clustering and combinations). I added network, content, discourse and review tags because my dataset also includes network and manual studies. 
 
 ### Data collection: how the study got its material
 
@@ -101,7 +101,7 @@ When a case is unclear, these rules decide.
 
 **General**
 
-1. **The methods section decides, not the abstract.** I tag what the paper actually analyses, not what it mentions.
+1. **The methods section decides, not the abstract.** I tag what the paper analyses, not just what it mentions.
 2. **No full text, no guessing.** If I cannot open the full text, I leave data and region empty and note "full text not accessible". `data:not-reported` is only for papers that really don't say.
 3. **Twitter and X** are always `platform:twitter`.
 
@@ -127,7 +127,7 @@ When a case is unclear, these rules decide.
 
 ## Worked example: Roufas et al. 2025
 
-Roufas et al. 2025 (IFIP workshop proceedings, Springer) shows why rule 1 matters: the abstract says the study uses "Twitter and Reddit", but the methods section shows Reddit only.
+Roufas et al. 2025 (IFIP workshop proceedings, Springer) shows why rule 1 matters. The abstract states the study uses "Twitter and Reddit", but the methods section shows the only Reddit was used.
 
 | Category | Tags | Evidence (section 4.1) | Rule |
 | --- | --- | --- | --- |
@@ -162,6 +162,6 @@ The tags record where and how studies look, not what they find or who made them.
 - **Whether data is shared:** not tagged (e.g. Shiwakoti and Gokcimen share their datasets).
 - **Findings:** whether a study found polarization, denial or activism is not tagged.
 - **The researchers:** their location and funding are not recorded.
-- **One coder:** all tags are my judgement; there is no reliability check.
+- **One coder:** all tags are my own judgement; there is no reliability check.
 
 **Unsure:** `data:` does not say which route belongs to which platform. Rauchfleisch used the API for Twitter, a scraper for news and an archive for the press, but the tags only say api, scraping, archive.
