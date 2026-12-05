@@ -1,4 +1,6 @@
-
+---
+title: Studying climate change discourse with digital methods
+---
 ## Research question
 Which platforms, methods, data sources and regions do studies of online climate change discourse use, and what gets left out?
 
