@@ -53,7 +53,7 @@ The notebook (Python, pandas) splits the Zotero tags into a table, counts them p
 
 ## How to reproduce
 1. Open the notebook in JupyterLab (I used jupyter.org/try-jupyter).
-2. Put `DH_Zotero_V3.csv` in the same folder as the notebook.
+2. Download the repo, put the notebook and data/DH_Zotero_V3.csv in the same folder, then run all cells.
 3. Run all cells.
 
 ## Limits
