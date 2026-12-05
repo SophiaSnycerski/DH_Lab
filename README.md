@@ -1,6 +1,3 @@
-# Studying climate change discourse with digital methods
-
-DH Lab project, University of Bern, HS 2026.
 
 ## Research question
 Which platforms do studies of online climate change discourse look at, which methods do they use, how do they collect their data, and what gets left out?
