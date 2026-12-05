@@ -1,6 +1,6 @@
 
 ## Research question
-Which platforms do studies of online climate change discourse look at, which methods do they use, how do they collect their data, and what gets left out?
+Which platforms, methods, data sources and regions do studies of online climate change discourse use, and what gets left out?
 
 ## The data
 The dataset is my own Zotero bibliography: **31 peer-reviewed studies** about climate change discourse online.
