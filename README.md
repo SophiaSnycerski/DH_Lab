@@ -7,7 +7,7 @@ permalink: /
 Which platforms, methods, data sources and regions do studies of online climate change discourse use, and what gets left out?
 
 ## The data
-The dataset is my own Zotero bibliography: **31 peer-reviewed studies** about climate change discourse online.
+The dataset is my own Zotero bibliography: **31 studies** about climate change discourse online.
 
 - **Found via:** Google search + "Related articles" (10 Oct 2026), Google Scholar (13 Nov 2026) and OpenAlex (13 Nov 2026), all with the same search query "Studying climate change discourse with digital methods".
 - **Tagged by hand** after reading each paper's methods section, with four categories and a fixed vocabulary (several values per paper are allowed):
@@ -62,7 +62,7 @@ The notebook (Python, pandas) splits the Zotero tags into a table, counts them p
 Small, hand-collected sample with English search words and one coder, so these are patterns in my sample, not in all research. More detail will follow in the write-up (coming after the presentation on 8 Dec 2026).
 
 ## AI use
-I used Claude (Anthropic) to help write the notebook code. All tagging decisions and interpretations are my own.
+XXX - Fill out 
 
 ## Licence
 Data and content: [CC0 1.0 Universal](LICENSE) – free to use for any purpose, no credit required.
