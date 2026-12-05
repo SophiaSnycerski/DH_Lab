@@ -1,7 +1,5 @@
 # Codebook – DH Lab tagging
 
-Sophia Snycerski · last updated 5 December 2026
-
 This codebook lists every tag in my dataset, what it means and how I decided unclear cases, so someone else could tag a paper the same way.
 
 ## Research question
