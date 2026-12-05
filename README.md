@@ -6,7 +6,7 @@ DH Lab project, University of Bern, HS 2026.
 Which platforms do studies of online climate change discourse look at, which methods do they use, how do they collect their data, and what gets left out?
 
 ## The data
-The dataset is my own Zotero bibliography: **31 peer-reviewed studies** (plus one PhD thesis as a documented exception) about climate change discourse online.
+The dataset is my own Zotero bibliography: **31 peer-reviewed studies** about climate change discourse online.
 
 - **Found via:** Google search + "Related articles" (~10 Oct 2026), Google Scholar (13 Nov 2026) and OpenAlex (13 Nov 2026), all with the same search query "Studying climate change discourse with digital methods".
 - **Tagged by hand** after reading each paper's methods section, with four categories and a fixed vocabulary (several values per paper are allowed):
@@ -23,6 +23,31 @@ The dataset is my own Zotero bibliography: **31 peer-reviewed studies** (plus on
 | `model/` | Data model diagram (draw.io) |
 | `notebook/` | Jupyter notebook with the analysis and charts it produces |
 
+## Files
+
+| What | Link |
+|---|---|
+| Data (Zotero CSV, 31 papers) | [data/](https://github.com/SophiaSnycerski/DH_Lab/tree/main/data) |
+| Analysis notebook | [notebooks_DH Project_DH_Lab_analysis.ipynb](https://github.com/SophiaSnycerski/DH_Lab/blob/main/notebook/notebooks_DH%20Project_DH_Lab_analysis.ipynb) |
+| Data model | [model/](https://github.com/SophiaSnycerski/DH_Lab/tree/main/model) |
+
+## Results
+
+### Platforms
+![Papers per platform](notebook/platform.png)
+
+### Methods
+![Papers per method](notebook/method.png)
+
+### How the data was collected
+![Papers per data collection route](notebook/data.png)
+
+### Regions
+![Papers per region](notebook/region.png)
+
+### Which methods are used on which platforms
+![Platform × method network](notebook/platform_method.png)
+
 ## Analysis
 The notebook (Python, pandas) splits the Zotero tags into a table, counts them per category (4 bar charts) and draws a network showing which platforms are studied with which methods.
 
@@ -35,7 +60,7 @@ The notebook (Python, pandas) splits the Zotero tags into a table, counts them p
 Small, hand-collected sample with English search words and one coder, so these are patterns in my sample, not in all research. More detail will follow in the write-up (coming after the presentation on 8 Dec 2026).
 
 ## AI use
-I used Claude (Anthropic) to help write the notebook code and to discuss tagging decisions. All tagging decisions and interpretations are my own.
+I used Claude (Anthropic) to help write the notebook code. All tagging decisions and interpretations are my own.
 
 ## Licence
 Data and content: [CC0 1.0 Universal](LICENSE) – free to use for any purpose, no credit required.
