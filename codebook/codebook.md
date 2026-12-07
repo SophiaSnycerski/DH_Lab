@@ -26,13 +26,13 @@ I used the same search words in three tools: "Studying climate change discourse 
 
 ## Workflow
 
-1. **Search** in Google, Google Scholar and OpenAlex (see above) and note the date.
+1. **Search** in Google, Google Scholar and OpenAlex and note the date.
 2. **Screen** title and abstract against the three inclusion rules.
 3. **Save** kept papers in Zotero and check the metadata (authors, year, journal, DOI, item type).
 4. **Read the methods section** of each paper. The methods section decides, not the abstract.
 5. **Tag** each paper in Zotero with the fixed tags below.
 6. **Export** the Zotero collection as CSV → `data/DH_Zotero_V3.csv` in the GitHub repo.
-7. **Analyse** the CSV in the Jupyter notebook (counts, bar charts, platform × method network).
+7. **Analyze** the CSV in the Jupyter notebook (counts, bar charts, platform × method network).
 
 ## Tags
 
@@ -102,7 +102,7 @@ When a case is unclear, these rules decide.
 **General**
 
 1. **The methods section decides, not the abstract.** I tag what the paper analyses, not just what it mentions.
-2. **No full text, no guessing.** If I cannot open the full text, I leave data and region empty and note "full text not accessible". `data:not-reported` is only for papers that really don't say.
+2. **No full text, no guessing.** If I cannot open the full text, I leave data and region empty and note "full text not accessible". `data:not-reported` is only for papers that do not explicitly mention where their data is from.
 3. **Twitter and X** are always `platform:twitter`.
 
 **Data collection**
@@ -157,7 +157,7 @@ The publisher's version was paywalled, even on the university network. I found t
 The tags record where and how studies look, not what they find or who made them.
 
 - **Language:** not a tag, so an English-only study can still be tagged `region:global`.
-- **Time period and dataset size:** not tagged. A study of 6.66 million tweets and a study of a few hundred posts both count as one paper.
+- **Time period and dataset size:** not tagged.
 - **Manual vs computational:** not a tag.
 - **Whether data is shared:** not tagged (e.g. Shiwakoti and Gokcimen share their datasets).
 - **Findings:** whether a study found polarization, denial or activism is not tagged.
