@@ -1,0 +1,30 @@
+# order: busiest at the top
+def strength(n):
+    return G.degree(n, weight="weight")
+
+methods = set(G.nodes()) - platforms
+plat_order = sorted(platforms, key=strength)
+meth_order = sorted(methods, key=strength)
+
+pos = {}
+for i, n in enumerate(plat_order):
+    pos[n] = (0, i / (len(plat_order) - 1))
+for i, n in enumerate(meth_order):
+    pos[n] = (1, i / (len(meth_order) - 1))
+
+widths = [G[u][v]["weight"] for u, v in G.edges()]
+colors = ["steelblue" if n in platforms else "darkorange" for n in G.nodes()]
+
+plt.figure(figsize=(10, 7))
+nx.draw_networkx_edges(G, pos, width=widths, edge_color="grey", alpha=0.6)
+nx.draw_networkx_nodes(G, pos, node_color=colors, node_size=300)
+for n, (x, y) in pos.items():
+    if n in platforms:
+        plt.text(x - 0.03, y, n, ha="right", va="center", fontsize=11)
+    else:
+        plt.text(x + 0.03, y, n, ha="left", va="center", fontsize=11)
+plt.axis("off")
+plt.xlim(-0.4, 1.4)
+plt.title("Platforms (blue) × methods (orange); line width = number of papers")
+plt.savefig("network_platform_method.png", dpi=200, bbox_inches="tight")
+plt.show()
