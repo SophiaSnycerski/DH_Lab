@@ -16,7 +16,7 @@ I used the same search words in three tools: "Studying climate change discourse 
 | --- | --- | --- | --- |
 | #1–19 | Google search | 10 Oct 2026 | Search, then followed "Related articles" under good results (snowballing) |
 | #20–25 | Google Scholar | 13 Nov 2026 | Search, screened results on page |
-| #26–32 | OpenAlex | 13 Nov 2026 | Search, sorted by "Best matches"; screened the first 10 only |
+| #26–31 | OpenAlex | 13 Nov 2026 | Search, sorted by "Best matches"; screened the first 10 only |
 
 **Inclusion rules.** A paper is selected if all three are true:
 
